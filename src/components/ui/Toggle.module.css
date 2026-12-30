@@ -1,0 +1,4 @@
+.toggle { width: 48px; height: 28px; flex: none; display: inline-flex; align-items: center; padding: 3px; border: 2px solid var(--c-border-strong); border-radius: 14px; background: var(--c-white); cursor: pointer; transition: background .15s, border-color .15s; }
+.knob { width: 18px; height: 18px; border-radius: 50%; background: var(--c-black); opacity: .6; transition: transform .15s; }
+.on { background: var(--c-blue); border-color: var(--c-blue); }
+.on .knob { background: var(--c-white); opacity: 1; transform: translateX(20px); }

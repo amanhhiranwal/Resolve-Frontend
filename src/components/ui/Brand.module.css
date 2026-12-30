@@ -1,0 +1,9 @@
+/* Capitals and wide tracking follow the brand's own logo. */
+.brand { display: inline-flex; flex-direction: column; align-items: center; line-height: 1; text-transform: uppercase; font-size: 21px; }
+.name { font: 800 1em/1 var(--font-head); letter-spacing: -.055em; }
+.sub { display: flex; align-items: center; margin-top: .3em; font-size: .42em; letter-spacing: .42em; }
+.sub i { width: .72em; height: .72em; margin-right: .5em; border-radius: 50%; background: var(--c-red); }
+.sub i:first-child { margin-left: .5em; }
+.sub i + i { background: var(--c-green); }
+.sub i + i + i { background: var(--c-blue); margin-right: 0; }
+.large { font-size: 34px; }

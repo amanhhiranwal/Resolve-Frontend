@@ -1,0 +1,18 @@
+/* Zero-height, so inserting never shifts the page; the button sits on the seam. */
+.inserter { position: relative; z-index: 3; height: 0; display: grid; place-items: center; }
+.inserter::before { content: ""; position: absolute; left: 0; right: 0; height: 2px; background: var(--c-blue); opacity: 0; pointer-events: none; }
+.btn { position: relative; display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; border-radius: 50%; background: var(--c-black); color: var(--c-white); cursor: pointer; opacity: 0; }
+.btn:hover, .btn:focus-visible { background: var(--c-blue); opacity: 1; }
+.inserter:hover::before, .inserter:focus-within::before { opacity: 1; }
+
+.end { max-width: 816px; margin: 0 auto; padding: 56px 0 120px; border: solid transparent; border-width: 0 28px; container-type: inline-size; }
+@container (max-width: 460px) { .quick { grid-template-columns: repeat(3, 1fr); } .all { grid-column: 1 / -1; } }
+.emptyText { margin: 0 0 20px; font-size: 18px; }
+.quick { display: grid; grid-template-columns: repeat(5, 1fr); overflow: hidden; border: 1px solid var(--c-border-strong); border-radius: var(--r-panel); background: var(--c-white); color: var(--c-black); }
+.quickBtn { display: flex; flex-direction: column; align-items: center; gap: 10px; padding: 22px 6px 18px; border: 0; background: none; font-size: 14px; font-weight: 500; cursor: pointer; }
+.quickBtn:hover, .quickBtn:focus-visible { background: var(--c-hover); outline-offset: -3px; }
+.all { background: var(--c-black); color: var(--c-white); }
+.all:hover, .all:focus-visible { background: var(--c-blue); }
+@media (hover: none) { .btn { opacity: 1; } }
+.addQuestion { display: flex; align-items: center; justify-content: center; gap: 10px; width: 100%; padding: 22px; border: 0; border-radius: var(--r-panel); background: var(--c-black); color: var(--c-white); font-size: 16px; font-weight: 600; cursor: pointer; }
+.addQuestion:hover { background: var(--c-blue); }

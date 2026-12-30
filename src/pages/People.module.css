@@ -1,0 +1,6 @@
+.name { font-weight: 600; }
+.name + small { display: block; font-size: 14px; color: var(--c-ink-soft); }
+.email { color: var(--c-ink-soft); overflow-wrap: anywhere; }
+.role { width: auto; padding: 7px 10px; }
+.actions { text-align: right; white-space: nowrap; }
+.actions > * { vertical-align: middle; }

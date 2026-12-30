@@ -1,0 +1,12 @@
+.scroll { flex: 1; min-width: 0; overflow: auto; }
+.lessonHead { max-width: 816px; margin: 0 auto; padding: 72px 28px 12px; }
+.titleRow { display: flex; align-items: flex-start; gap: 12px; }
+.titleRow button { margin-top: 10px; }
+.lessonTitle { flex: 1; min-width: 0; padding: 0; border: 0; background: none; color: inherit; resize: none; field-sizing: content; font: 800 clamp(34px, 3.6vw, 50px)/1.1 var(--font-head); letter-spacing: -.02em; }
+.lessonTitle:focus { outline: none; box-shadow: 0 3px 0 var(--c-blue); }
+.lessonTitle::placeholder { color: inherit; opacity: .56; }
+.subtitle { margin: 12px 0 0; font-size: 20px; }
+.flags { margin: 18px 0 0; padding-left: 14px; border-left: 5px solid var(--c-red); }
+.empty { flex: 1; display: grid; place-items: center; color: var(--c-ink-soft); }
+.filledHead { padding-bottom: 48px; margin-bottom: 28px; }
+.quizNote { margin: 18px 0 0; }

@@ -1,0 +1,2 @@
+.ind { font-size: 14px; color: var(--c-ink-soft); }
+.error { padding-left: 10px; border-left: 5px solid var(--c-red); color: var(--c-black); font-weight: 600; }

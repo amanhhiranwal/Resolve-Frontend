@@ -1,0 +1,7 @@
+.grid { display: grid; grid-template-columns: 1fr 1fr; gap: 18px 14px; }
+.option { min-width: 0; padding: 0; border: 0; background: none; text-align: left; cursor: pointer; }
+.option > span { display: block; margin-top: 8px; font-size: 14px; }
+.thumb { height: 104px; overflow: hidden; border: 1px solid var(--c-border-strong); border-radius: var(--r-control); background: var(--c-white); }
+.option:hover .thumb { border-color: var(--c-black); }
+.on .thumb { outline: 3px solid var(--c-black); outline-offset: 2px; }
+.on > span { font-weight: 600; }

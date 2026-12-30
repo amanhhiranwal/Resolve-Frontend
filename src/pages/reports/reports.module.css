@@ -1,0 +1,33 @@
+.tabs { display: flex; gap: 4px; margin-bottom: 32px; border-bottom: 1px solid var(--c-border); overflow-x: auto; }
+.tabs button { padding: 10px 16px; border: 0; border-bottom: 4px solid transparent; background: none; font: inherit; font-weight: 600; white-space: nowrap; cursor: pointer; }
+.tabs button:hover { background: var(--c-hover); }
+.tabs button[aria-selected="true"] { border-color: var(--c-black); }
+.tabs button:focus-visible { outline-offset: -3px; }
+.filters { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; }
+.filters select, .filters label input { width: auto; }
+.filters label { display: flex; align-items: center; gap: 8px; }
+.search.search { flex: 1 1 320px; width: auto; }
+.found { display: flex; flex-wrap: wrap; align-items: center; gap: 8px 20px; margin: 20px 0; }
+.found > span { font-weight: 600; }
+.found > :last-child { margin-left: auto; }
+.sort { display: inline-flex; gap: 4px; padding: 0; border: 0; background: none; font: inherit; cursor: pointer; }
+.sort:hover { text-decoration: underline; text-underline-offset: 4px; }
+.sort i { width: 1em; font-style: normal; }
+.link { padding: 0; border: 0; background: none; font: inherit; text-align: left; text-decoration: underline; text-underline-offset: 4px; cursor: pointer; }
+.project { font-weight: 600; text-underline-offset: 4px; }
+.meter { min-width: 150px; }
+.flag { padding-left: 8px; border-left: 4px solid var(--c-red); font-weight: 600; }
+.back { padding-left: 8px !important; border-left: 4px solid var(--c-red); }
+.when { white-space: nowrap; }
+.noteCell { max-width: 36ch; overflow-wrap: anywhere; }
+.footnote { max-width: 72ch; font-size: 14px; color: var(--c-ink-soft); }
+.filters ~ * small, .found ~ * small { display: block; font-size: 14px; color: var(--c-ink-soft); }
+.detail > td { padding: 4px 0 24px 20px; background: var(--c-accent-soft); }
+.history { display: grid; gap: 14px; margin: 16px 0 0; padding: 0; list-style: none; }
+.history li { padding-left: 12px; border-left: 4px solid var(--c-blue); }
+.history .back { border-color: var(--c-red); padding-left: 12px !important; }
+.history b, .history span, .history q { display: block; }
+.history b { font-weight: 600; }
+.history span { color: var(--c-ink-soft); }
+.name { min-width: 190px; }
+.name .link { font-size: 14px; }

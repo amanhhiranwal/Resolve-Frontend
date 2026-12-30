@@ -1,0 +1,3 @@
+.scoreRow { display: flex; align-items: center; justify-content: space-between; gap: 24px; padding: 18px 0; border-top: 1px solid var(--c-border); }
+.scoreLabel { font-weight: 600; }
+.scoreHint { font-size: 14px; color: var(--c-ink-soft); }

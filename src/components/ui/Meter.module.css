@@ -1,0 +1,6 @@
+.meter { display: flex; align-items: center; gap: 10px; min-width: 120px; }
+.track { flex: 1; height: 8px; border-radius: 4px; background: rgb(92 114 183 / .2); overflow: hidden; }
+.fill, .full { display: block; height: 100%; border-radius: 4px; background: var(--c-blue); }
+.full { background: var(--c-green); }
+.value { min-width: 38px; font-size: 14px; font-variant-numeric: tabular-nums; text-align: right; color: var(--c-ink); }
+.none { font-size: 14px; color: var(--c-ink-soft); }

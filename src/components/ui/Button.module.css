@@ -1,0 +1,18 @@
+.btn {
+  display: inline-flex; align-items: center; justify-content: center; gap: 8px; min-height: 42px; padding: 9px 18px;
+  border: 1px solid transparent; border-radius: var(--r-control); background: none;
+  font-size: 15px; font-weight: 600; line-height: 1.3; cursor: pointer; white-space: nowrap;
+}
+.btn:disabled { opacity: .4; cursor: default; }
+
+.primary { background: var(--c-black); border-color: var(--c-black); color: var(--c-white); }
+.primary:hover:not(:disabled) { background: var(--c-blue); border-color: var(--c-blue); }
+.default { background: var(--c-white); border-color: var(--c-border-strong); }
+.default:hover:not(:disabled) { border-color: var(--c-black); background: var(--c-hover); }
+.ghost:hover:not(:disabled), .danger:hover:not(:disabled) { background: var(--c-hover); }
+.dangerSolid { background: var(--c-red); border-color: var(--c-red); color: var(--c-black); }
+.dangerSolid:hover:not(:disabled) { background: var(--c-black); border-color: var(--c-black); color: var(--c-white); }
+
+.iconBtn { display: inline-grid; place-items: center; flex: none; width: 36px; height: 36px; padding: 0; border: 0; border-radius: var(--r-control); background: none; cursor: pointer; }
+.iconBtn.danger:hover { background: var(--c-red); }
+.iconBtn:disabled { opacity: .3; cursor: default; }

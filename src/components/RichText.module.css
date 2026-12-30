@@ -1,0 +1,21 @@
+.wrap { border: 1px solid var(--c-border-strong); border-radius: var(--r-control); overflow: hidden; background: var(--c-white); }
+.wrap:focus-within { border-color: var(--c-blue); box-shadow: 0 0 0 1px var(--c-blue); }
+.bar { display: flex; align-items: center; flex-wrap: wrap; gap: 2px; padding: 6px; border-bottom: 1px solid var(--c-border); }
+.btn { display: inline-grid; place-items: center; min-width: 32px; height: 32px; padding: 0 6px; border: 0; border-radius: 7px; background: none; font-size: 16px; line-height: 1; cursor: pointer; }
+.btn:hover, .btn[aria-expanded="true"] { background: var(--c-hover); }
+.size { height: 32px; padding: 0 6px; border: 0; border-radius: 7px; background: none; font-size: 14px; font-weight: 500; cursor: pointer; }
+.size:hover { background: var(--c-hover); }
+.sep { width: 1px; height: 20px; margin: 0 4px; background: var(--c-border); }
+.ink { font-weight: 600; border-bottom: 4px solid var(--c-red); padding-bottom: 1px; }
+.hi { font-weight: 600; padding: 3px 6px; background: var(--c-green); }
+.picker { padding: 12px; border-bottom: 1px solid var(--c-border); }
+.editor { min-height: 160px; padding: 16px; outline: none; font-size: 16px; line-height: 1.6; }
+.editor:focus-visible { outline: none; }
+.editor:empty::before { content: attr(data-placeholder); color: rgb(0 0 0 / .56); }
+.editor p { margin: 0 0 .7em; }
+.editor p:last-child { margin-bottom: 0; }
+.editor ul, .editor ol { margin: 0 0 .7em; padding-left: 1.4em; }
+.compact { position: relative; overflow: visible; }
+.compact .editor { min-height: 46px; padding: 11px 13px; font-size: 15px; line-height: 1.5; }
+.compact .bar { position: absolute; left: -1px; right: -1px; bottom: calc(100% + 4px); z-index: 6; border: 0; border-radius: var(--r-control); background: var(--c-white); box-shadow: var(--shadow-pop); visibility: hidden; }
+.compact:focus-within .bar { visibility: visible; }

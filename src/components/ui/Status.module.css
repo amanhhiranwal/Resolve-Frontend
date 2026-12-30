@@ -1,0 +1,4 @@
+.status { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; line-height: 1.35; }
+.status i { flex: none; width: 11px; height: 11px; border-radius: 50%; }
+.active { background: var(--c-blue); }
+.done { background: var(--c-green); }

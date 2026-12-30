@@ -1,0 +1,73 @@
+/* Design tokens: the single source of truth for the editor's look.
+   Five colours only: black, white and the three Makerspace Masters hues. Hairlines and
+   secondary text are black at reduced strength, never a separate grey. */
+:root {
+  --c-black: #000000;
+  --c-white: #ffffff;
+  --c-blue: #5c72b7;
+  --c-green: #9acd6b;
+  --c-red: #f04236;
+
+  --c-bg: var(--c-white);
+  --c-surface: var(--c-white);
+  --c-hover: rgb(0 0 0 / .05);
+  --c-border: rgb(0 0 0 / .14);
+  --c-border-strong: rgb(0 0 0 / .46);
+  --c-ink: var(--c-black);
+  --c-ink-soft: rgb(0 0 0 / .66);
+  --c-accent: var(--c-blue);
+  --c-accent-soft: rgb(92 114 183 / .13);
+  --c-scrim: rgb(0 0 0 / .5);
+
+  --r-control: 10px;
+  --r-panel: 16px;
+  --shadow-pop: 0 0 0 1px var(--c-border), 0 14px 40px rgb(0 0 0 / .18);
+
+  --font: "Work Sans", -apple-system, "Segoe UI", Arial, sans-serif;
+  --font-head: Montserrat, "Work Sans", -apple-system, "Segoe UI", Arial, sans-serif;
+
+  --topbar-h: 68px;
+  --rail-w: 260px;
+}
+
+* { box-sizing: border-box; }
+#root { min-height: 100vh; }
+body {
+  margin: 0; font: 400 15px/1.55 var(--font); color: var(--c-ink); background: var(--c-bg);
+  -webkit-font-smoothing: antialiased;
+}
+h1, h2, h3 { font-family: var(--font-head); font-weight: 700; line-height: 1.2; letter-spacing: -.01em; }
+button { font-family: inherit; color: inherit; }
+input, textarea, select { font-family: inherit; color: inherit; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--c-blue); outline-offset: 2px; }
+
+.rl-field {
+  width: 100%; padding: 11px 13px; border: 1px solid var(--c-border-strong); border-radius: var(--r-control);
+  background: var(--c-white); font-size: 15px; line-height: 1.4;
+}
+select.rl-field {
+  appearance: none; padding-right: 38px; cursor: pointer;
+  background: var(--c-white) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M4 6l4 4 4-4'/%3E%3C/svg%3E") no-repeat right 13px center;
+}
+.rl-field::placeholder { color: rgb(0 0 0 / .56); }
+.rl-field:hover { border-color: var(--c-black); }
+.rl-field:focus { outline: 2px solid var(--c-blue); outline-offset: -1px; border-color: var(--c-blue); }
+.rl-loading { height: 100vh; display: grid; place-items: center; align-content: center; gap: 18px; color: var(--c-ink-soft); }
+
+/* The frame every page outside a project shares. */
+.rl-page { max-width: 1320px; margin: 0 auto; padding: 48px 40px 120px; }
+.rl-page h1 { margin: 0; font-size: 42px; font-weight: 800; letter-spacing: -.025em; }
+.rl-page-head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px 24px; margin-bottom: 32px; }
+.rl-table { width: 100%; border-collapse: collapse; }
+.rl-table th { padding: 10px 20px 10px 0; border-bottom: 2px solid var(--c-black); font-size: 14px; font-weight: 600; text-align: left; white-space: nowrap; }
+.rl-table td { padding: 13px 20px 13px 0; border-bottom: 1px solid var(--c-border); }
+.rl-table :is(th, td):last-child { padding-right: 0; }
+.rl-table .num { text-align: right; font-variant-numeric: tabular-nums; }
+.rl-scroll { overflow-x: auto; }
+@media (max-width: 760px) { .rl-page { padding: 28px 20px 80px; } .rl-page h1 { font-size: 34px; } }
+
+/* Inline messages: a red or green bar with black text, readable at any size. */
+.rl-error { padding: 11px 14px; border-left: 5px solid var(--c-red); background: rgb(240 66 54 / .1); font-size: 14px; }
+
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { animation: none !important; transition: none !important; } }

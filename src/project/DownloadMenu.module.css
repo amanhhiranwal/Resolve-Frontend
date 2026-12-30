@@ -1,0 +1,7 @@
+.wrap { position: relative; }
+.menu { position: absolute; right: 0; top: calc(100% + 10px); z-index: 50; width: 290px; padding: 10px; border-radius: var(--r-panel); background: var(--c-white); box-shadow: var(--shadow-pop); }
+.item { display: block; width: 100%; padding: 10px 12px; border: 0; border-radius: var(--r-control); background: none; font-size: 15px; text-align: left; cursor: pointer; }
+.item:hover:not(:disabled) { background: var(--c-hover); }
+.item:disabled { opacity: .5; cursor: default; }
+.item strong { display: block; font-weight: 600; }
+.item small { font-size: 14px; color: var(--c-ink-soft); }

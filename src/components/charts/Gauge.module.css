@@ -1,0 +1,13 @@
+.gauge { margin: 0; text-align: center; }
+.gauge svg { display: block; width: 100%; max-width: 290px; margin: 0 auto; }
+.track, .fill, .full { fill: none; stroke-width: 18; }
+.track { stroke: rgb(92 114 183 / .2); }
+.fill { stroke: var(--c-blue); }
+.full { stroke: var(--c-green); }
+.tick { font: 500 13px var(--font); fill: var(--c-ink-soft); text-anchor: middle; dominant-baseline: middle; }
+.value { font: 800 36px var(--font-head); letter-spacing: -.02em; text-anchor: middle; }
+.needle { transform-origin: 130px 130px; transition: transform .9s cubic-bezier(.3, 1.25, .5, 1); }
+.hole { fill: var(--c-white); }
+.gauge figcaption { margin-top: 10px; }
+.gauge strong { display: block; font-size: 17px; font-weight: 600; }
+.gauge span { color: var(--c-ink-soft); }

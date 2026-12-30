@@ -1,0 +1,6 @@
+.region { position: fixed; left: 0; right: 0; bottom: 24px; z-index: 200; display: flex; justify-content: center; padding: 0 16px; pointer-events: none; }
+.toast { display: flex; align-items: center; gap: 8px; max-width: 620px; padding: 8px 8px 8px 20px; border-left: 6px solid var(--c-green); border-radius: var(--r-control); background: var(--c-black); color: var(--c-white); font-weight: 500; pointer-events: auto; }
+.error { border-color: var(--c-red); }
+.toast button { color: var(--c-white); }
+.toast button:hover { background: rgb(255 255 255 / .18); }
+.action { min-height: 36px; padding: 6px 12px; border: 0; border-radius: var(--r-control); background: none; font: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: 3px; cursor: pointer; }

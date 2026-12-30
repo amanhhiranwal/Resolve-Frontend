@@ -1,0 +1,14 @@
+.rows, .weeks { margin: 0; padding: 0; list-style: none; }
+.rows li { display: grid; grid-template-columns: 170px 1fr; align-items: center; gap: 16px; min-height: 46px; }
+.name { line-height: 1.3; overflow-wrap: anywhere; }
+.name small { display: block; font-size: 14px; color: var(--c-ink-soft); }
+.lane { display: flex; align-items: center; gap: 10px; padding-right: 34px; border-left: 1px solid var(--c-border-strong); }
+.bar, .doneBar { height: 20px; border-radius: 0 4px 4px 0; background: var(--c-blue); }
+.doneBar { background: var(--c-green); }
+.number { font-variant-numeric: tabular-nums; font-weight: 600; }
+
+.weeks { display: grid; grid-template-columns: repeat(8, 1fr); align-items: end; min-height: 190px; }
+.weeks li { display: flex; flex-direction: column; align-items: center; gap: 6px; }
+.column { width: 24px; border-radius: 4px 4px 0 0; background: var(--c-blue); }
+.week { align-self: stretch; height: 46px; padding-top: 8px; border-top: 1px solid var(--c-border-strong); margin-top: -6px; font-size: 13px; text-align: center; color: var(--c-ink-soft); }
+@media (max-width: 520px) { .rows li { grid-template-columns: 110px 1fr; } .week { font-size: 12px; } }

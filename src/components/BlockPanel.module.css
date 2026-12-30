@@ -1,0 +1,9 @@
+.panel { width: 400px; flex: none; display: flex; flex-direction: column; background: var(--c-white); border-left: 1px solid var(--c-border); }
+.head { display: flex; align-items: center; justify-content: space-between; padding: 18px 14px 6px 24px; }
+.title { margin: 0; font-size: 20px; }
+.tabs { display: flex; gap: 24px; padding: 0 24px; border-bottom: 1px solid var(--c-border); }
+.tabs button { padding: 10px 0 11px; margin-bottom: -1px; border: 0; border-bottom: 3px solid transparent; background: none; font-weight: 500; color: var(--c-ink-soft); cursor: pointer; }
+.tabs button:hover { color: var(--c-ink); }
+.tabs .on { color: var(--c-ink); font-weight: 600; border-color: var(--c-blue); }
+.body { flex: 1; overflow: auto; padding: 24px 24px 56px; }
+@media (max-width: 900px) { .panel { position: fixed; inset: auto 0 0; width: auto; height: 58vh; z-index: 30; border: 0; box-shadow: var(--shadow-pop); } }

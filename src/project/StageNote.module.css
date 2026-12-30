@@ -1,0 +1,3 @@
+.bar { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 6px 28px; padding: 10px 24px; background: var(--c-accent-soft); border-bottom: 1px solid var(--c-border); }
+.note { padding-left: 12px; border-left: 4px solid var(--c-blue); overflow-wrap: anywhere; }
+.changes { border-color: var(--c-red); }

@@ -1,0 +1,5 @@
+.wrap { height: 100vh; display: flex; flex-direction: column; }
+.bar { min-height: var(--topbar-h); flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 8px; padding: 8px 20px 8px 14px; border-bottom: 1px solid var(--c-border); }
+.name { margin: 0; font-size: 18px; }
+.spacer { flex: 1; }
+.frame { flex: 1; width: 100%; border: 0; }

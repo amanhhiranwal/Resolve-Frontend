@@ -1,0 +1,7 @@
+.app { height: 100vh; height: 100dvh; display: flex; flex-direction: column; }
+.body { flex: 1; display: flex; min-height: 0; }
+/* On smaller screens the lesson list makes room while a block is being edited. */
+@media (max-width: 1279px) { .body:has([data-block-panel]) > :first-child { display: none; } }
+.stopped { display: flex; flex-wrap: wrap; align-items: center; gap: 10px 20px; }
+.lessonPicker { display: none; }
+@media (max-width: 900px) { .lessonPicker { display: block; border-width: 0 0 1px; border-radius: 0; } }

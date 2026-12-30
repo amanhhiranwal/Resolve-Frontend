@@ -1,0 +1,66 @@
+.page { display: flex; flex-direction: column; height: calc(100vh - var(--topbar-h) - 1px); min-height: 560px; }
+.head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px 24px; padding: 20px 40px; border-bottom: 1px solid var(--c-border); }
+.head h1 { margin: 0; font-size: 30px; font-weight: 800; letter-spacing: -.02em; }
+.head p { margin: 2px 0 0; color: var(--c-ink-soft); }
+.tools { display: flex; flex-wrap: wrap; gap: 8px; }
+.messages { padding: 0 40px; }
+.messages > * { margin: 14px 0; }
+.layout { flex: 1; display: flex; min-height: 0; }
+.canvas {
+  flex: 1; min-width: 0;
+  --xy-edge-stroke: var(--c-black); --xy-edge-stroke-width: 2.5; --xy-edge-stroke-selected: var(--c-blue);
+  --xy-connectionline-stroke: var(--c-blue); --xy-connectionline-stroke-width: 3; --xy-background-color: var(--c-white);
+}
+
+/* Steps */
+.stage { display: flex; flex-direction: column; gap: 3px; width: 190px; padding: 14px 16px 16px; border: 2px solid var(--c-black); border-radius: 12px; background: var(--c-white); font-size: 14px; line-height: 1.35; color: var(--c-ink-soft); }
+.stage strong { font: 700 17px/1.25 var(--font-head); color: var(--c-ink); overflow-wrap: anywhere; }
+.top { display: flex; align-items: center; justify-content: space-between; margin-bottom: 5px; font-weight: 600; color: var(--c-ink); }
+.role { padding: 2px 9px; border-radius: 6px; background: var(--c-blue); color: var(--c-white); font-weight: 600; }
+.final { border-color: var(--c-green); box-shadow: 0 0 0 2px var(--c-green); }
+.final .role { background: var(--c-green); color: var(--c-black); }
+.busy { font-weight: 600; color: var(--c-ink); }
+.selected { outline: 4px solid var(--c-blue); outline-offset: 3px; }
+.problem { outline: 4px solid var(--c-red); outline-offset: 3px; }
+.stage .handle { width: 16px; height: 16px; border: 3px solid var(--c-white); border-radius: 50%; background: var(--c-black); box-shadow: 0 0 0 2px var(--c-black); }
+.stage .handle:hover { background: var(--c-blue); }
+.stage .target, .stage .fixed { opacity: 0; } /* arrows end here; the arrowhead marks the spot */
+.stage .fixed { pointer-events: none; }
+.stage .backOut { left: 32%; background: var(--c-red); }
+.stage .backIn { left: 68%; }
+
+/* Arrows */
+.canvas .backEdge { stroke: var(--c-red); }
+.canvas .edgeSelected { stroke: var(--c-blue); stroke-width: 4; }
+.label { position: absolute; z-index: 2000; /* above arrows of a selected step */ max-width: 130px; padding: 3px 9px; border: 1px solid var(--c-border-strong); border-radius: 8px; background: var(--c-white); font-size: 13px; font-weight: 600; line-height: 1.25; text-align: center; pointer-events: none; }
+.labelSelected { background: var(--c-blue); border-color: var(--c-blue); color: var(--c-white); }
+
+/* React Flow's own controls */
+.canvas :global(.react-flow__controls) { display: flex; flex-direction: column; border-radius: var(--r-control); background: var(--c-white); box-shadow: 0 0 0 1px var(--c-border-strong); overflow: hidden; }
+.canvas :global(.react-flow__controls-button) { display: grid; place-items: center; width: 36px; height: 36px; padding: 0; border: 0; background: none; cursor: pointer; }
+.canvas :global(.react-flow__controls-button:hover) { background: var(--c-hover); }
+.canvas :global(.react-flow__controls-button svg) { width: 14px; height: 14px; }
+.canvas :global(.react-flow__attribution) { padding: 2px 6px; font-size: 12px; }
+
+/* Side panel */
+.panel { flex: none; display: flex; flex-direction: column; gap: 18px; width: 340px; padding: 20px 24px 40px; border-left: 1px solid var(--c-border); overflow-y: auto; }
+.panel h2 { margin: 0; font-size: 20px; }
+.panel h3 { margin: 12px 0 -4px; font-size: 16px; }
+.panelHead, .toggle, .moveHead { display: flex; align-items: center; justify-content: space-between; gap: 14px; }
+.field { display: flex; flex-direction: column; gap: 7px; font-size: 14px; font-weight: 600; }
+.moves { display: flex; flex-direction: column; gap: 14px; margin: 0; padding: 0; list-style: none; }
+.moves li { display: flex; flex-direction: column; gap: 8px; padding-left: 12px; border-left: 4px solid var(--c-border); }
+.moves li.highlighted { border-color: var(--c-blue); }
+.moveHead strong { font-weight: 600; }
+.panelFoot { display: flex; flex-direction: column; gap: 8px; margin-top: 12px; }
+.problems { margin: 6px 0 0; padding-left: 18px; }
+.problems button { padding: 0; border: 0; background: none; font: inherit; text-align: left; text-decoration: underline; cursor: pointer; }
+
+@media (max-width: 860px) {
+  .page { height: auto; }
+  .head { padding: 20px; }
+  .messages { padding: 0 20px; }
+  .layout { flex-direction: column; }
+  .canvas { flex: none; height: 60vh; }
+  .panel { width: auto; border: 0; border-top: 1px solid var(--c-border); }
+}

@@ -1,0 +1,10 @@
+.bar { min-height: var(--topbar-h); flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 8px 6px; padding: 8px 20px 8px 14px; background: var(--c-white); border-bottom: 1px solid var(--c-border); }
+.title { width: 300px; min-width: 120px; flex: 0 1 auto; field-sizing: content; max-width: 34vw; padding: 7px 10px; border: 1px solid transparent; border-radius: var(--r-control); background: none; font: 700 18px/1.3 var(--font-head); }
+.title:hover { border-color: var(--c-border-strong); }
+.title:focus { outline: 2px solid var(--c-blue); outline-offset: -1px; }
+.spacer { flex: 1; }
+@supports (field-sizing: content) { .title { width: auto; } }
+@media (max-width: 480px) {
+  .bar { gap: 2px; padding: 8px; }
+  .bar button { padding-inline: 10px; font-size: 14px; }
+}
